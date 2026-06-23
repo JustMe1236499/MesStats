@@ -1,20 +1,56 @@
+body {
+    font-family: "Oswald", Arial, Helvetica, sans-serif;
+    background: #4B5694;
+    color: #EAE0CF;
+    margin: 0px;
+    padding: 0px;
+}
+
+
 .logo a, .list a {
     color: inherit;
     text-decoration: none;
 }
 
-ul.head {
+ul.header {
     list-style-type: none;
     display: flex;
-    margin: 0;
-    padding: 0;
+    margin: 0px;
+    padding: 10px;
+    align-items: center;
+    background: #111844;
+    gap: 30px;
+    padding-right: 50px;
+    font-size: 20px;
+    box-shadow: 0px 2px 3px #090c21;
 }
 
 .logo{
     margin-right: auto;
     margin-left: 10px;
+    font-size: 45px;
 }
 
-.head .list{
-    margin-right: 10px;
+.section-one {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
 }
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    font-size: 20px;
+}
+
+.main-content button {
+    all: unset;
+    cursor: pointer;
+    border: 2px solid #EAE0CF;
+    border-radius: 10px;
+    padding: 2px 10px;
+    align-self: flex-start;
+}
+
+
+
